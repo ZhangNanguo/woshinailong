@@ -1,0 +1,5 @@
+# 编译调试版 APK
+./gradlew assembleDebug
+
+# 运行单元测试与 Lint 检查
+./gradlew testDebugUnitTest lintDebug
